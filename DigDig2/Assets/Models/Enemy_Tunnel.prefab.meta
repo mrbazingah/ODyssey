@@ -1,0 +1,11 @@
+fileFormatVersion: 2
+<<<<<<<< HEAD:DigDig2/Assets/Models/Enemy_Tunnel.prefab.meta
+guid: 793d7e036c10bb74689d290175966f19
+========
+guid: bd21b7ccb19530b429f507ef3ba2708e
+>>>>>>>> b5eb947b5cd835dac0ce207df5a033f07be85072:DigDig2/Assets/RoomTriggers/Prefabs/RoomTriggerManager.prefab.meta
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

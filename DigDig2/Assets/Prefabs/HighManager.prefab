@@ -1,0 +1,188 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6954498624361931290
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7708133037811384599}
+  - component: {fileID: 7707632418897257583}
+  - component: {fileID: 1126678058373419171}
+  - component: {fileID: 6314093966425340165}
+  m_Layer: 0
+  m_Name: HighManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7708133037811384599
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6954498624361931290}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.3422436, y: 1.1313169, z: 0.18358088}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7707632418897257583
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6954498624361931290}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f3b764a034d57b4eb6de3bf3c244504, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  highSmoothing: 3
+  SecondsHighLasts: 10
+  highCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0.40763712
+      outSlope: 0.40763712
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.5128365
+    - serializedVersion: 3
+      time: 0.38731062
+      value: 0.44946286
+      inSlope: 2.3646638
+      outSlope: 2.3646638
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.112648636
+      outWeight: 0.11538457
+    - serializedVersion: 3
+      time: 0.6864971
+      value: 1.0018015
+      inSlope: -0.009531639
+      outSlope: -0.009531639
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 1
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!114 &1126678058373419171
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6954498624361931290}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3121d25bf77620e49933ecd1f3731cc4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  bulge:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 34
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 34
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  color:
+    serializedVersion: 2
+    m_Curve: []
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  texture:
+    serializedVersion: 2
+    m_Curve: []
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  Materials: []
+--- !u!114 &6314093966425340165
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6954498624361931290}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 508e5eca6886f554d9d539cef204ee07, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  transitionCover: {fileID: 7287341093022060106, guid: 81a7ffb845788274ebea2182f6187c9c, type: 3}
+  <transitionAnimation>k__BackingField:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 4.1563873
+      outSlope: 4.1563873
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.054739628
+    - serializedVersion: 3
+      time: 0.49994606
+      value: 1.0047789
+      inSlope: -0.010249794
+      outSlope: -0.010249794
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 1
+    - serializedVersion: 3
+      time: 1
+      value: -0.0000014817342
+      inSlope: -4.6759834
+      outSlope: -4.6759834
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.054727968
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  <transitionTime>k__BackingField: 2
